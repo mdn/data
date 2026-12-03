@@ -5770,7 +5770,7 @@
     "groups": [
       "Filter Effects"
     ],
-    "initial": "black",
+    "initial": "1",
     "appliesto": "limitedSVGElementsFloodAndDropShadow",
     "computed": "specifiedValueClipped0To1",
     "order": "perGrammar",
