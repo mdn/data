@@ -11053,7 +11053,7 @@
     "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-skip-ink"
   },
   "text-decoration-skip-spaces": {
-    "syntax": "none | all | [ start || end ] ",
+    "syntax": "none | all | [ start || end ]",
     "media": "visual",
     "inherited": true,
     "animationType": "discrete",
