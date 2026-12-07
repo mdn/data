@@ -10879,7 +10879,7 @@
   "text-box-edge": {
     "syntax": "auto | <text-edge>",
     "media": "visual",
-    "inherited": false,
+    "inherited": true,
     "animationType": "discrete",
     "percentages": "no",
     "groups": [
