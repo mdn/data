@@ -11068,6 +11068,22 @@
     "status": "standard",
     "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-skip-ink"
   },
+  "text-decoration-skip-spaces": {
+    "syntax": "none | all | [ start || end ]",
+    "media": "visual",
+    "inherited": true,
+    "animationType": "discrete",
+    "percentages": "no",
+    "groups": [
+      "CSS Text Decoration"
+    ],
+    "initial": "start end",
+    "appliesto": "allElements",
+    "computed": "asSpecified",
+    "order": "perGrammar",
+    "status": "standard",
+    "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-skip-spaces"
+  },
   "text-decoration-style": {
     "syntax": "solid | double | dotted | dashed | wavy",
     "media": "visual",
