@@ -527,7 +527,7 @@
     "status": "standard",
     "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Values/random"
   },
-  "random-item": {
+  "random-item()": {
     "syntax": "random-item( <random-key> , [ <declaration-value>? ]# )",
     "groups": [
       "CSS Values and Units"
