@@ -5770,7 +5770,7 @@
     "groups": [
       "Filter Effects"
     ],
-    "initial": "black",
+    "initial": "1",
     "appliesto": "limitedSVGElementsFloodAndDropShadow",
     "computed": "specifiedValueClipped0To1",
     "order": "perGrammar",
@@ -10861,6 +10861,22 @@
     "status": "standard",
     "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-autospace"
   },
+  "text-autospace-size": {
+    "syntax": "<number [0,∞]>",
+    "media": "visual",
+    "inherited": true,
+    "animationType": "byComputedValueType",
+    "percentages": "no",
+    "groups": [
+      "CSS Text"
+    ],
+    "initial": "0.125",
+    "appliesto": "textElements",
+    "computed": "specifiedValueNumber",
+    "order": "perGrammar",
+    "status": "standard",
+    "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-autospace-size"
+  },
   "text-box": {
     "syntax": "normal | <'text-box-trim'> || <'text-box-edge'>",
     "media": "visual",
@@ -10879,7 +10895,7 @@
   "text-box-edge": {
     "syntax": "auto | <text-edge>",
     "media": "visual",
-    "inherited": false,
+    "inherited": true,
     "animationType": "discrete",
     "percentages": "no",
     "groups": [
@@ -11051,6 +11067,22 @@
     "order": "orderOfAppearance",
     "status": "standard",
     "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-skip-ink"
+  },
+  "text-decoration-skip-spaces": {
+    "syntax": "none | all | [ start || end ]",
+    "media": "visual",
+    "inherited": true,
+    "animationType": "discrete",
+    "percentages": "no",
+    "groups": [
+      "CSS Text Decoration"
+    ],
+    "initial": "start end",
+    "appliesto": "allElements",
+    "computed": "asSpecified",
+    "order": "perGrammar",
+    "status": "standard",
+    "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-skip-spaces"
   },
   "text-decoration-style": {
     "syntax": "solid | double | dotted | dashed | wavy",
