@@ -218,20 +218,6 @@
     "status": "standard",
     "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Values/position_value"
   },
-  "random": {
-    "groups": [
-      "CSS Types"
-    ],
-    "status": "standard",
-    "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Values/random"
-  },
-  "random-item": {
-    "groups": [
-      "CSS Types"
-    ],
-    "status": "standard",
-    "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Values/random-item"
-  },
   "ratio": {
     "groups": [
       "CSS Types"
