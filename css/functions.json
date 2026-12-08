@@ -304,6 +304,14 @@
     "status": "standard",
     "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Values/image/image-set"
   },
+  "inherit()": {
+    "syntax": "inherit( <custom-property-name>, <declaration-value>? )",
+    "groups": [
+      "CSS Values and Units"
+    ],
+    "status": "standard",
+    "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Values/inherit_function"
+  },
   "inset()": {
     "syntax": "inset( <length-percentage>{1,4} [ round <'border-radius'> ]? )",
     "groups": [
