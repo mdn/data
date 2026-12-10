@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.39.0](https://github.com/mdn/data/compare/v2.38.1...v2.39.0) (2026-12-10)
+
+
+### Features
+
+* Add data for text-decoration-skip-spaces property ([#1130](https://github.com/mdn/data/issues/1130)) ([02318a3](https://github.com/mdn/data/commit/02318a3dc2a021ef1546ddbaa34cf86e42181abf))
+* Add data for view-transition-group ([#1135](https://github.com/mdn/data/issues/1135)) ([be5862c](https://github.com/mdn/data/commit/be5862cc5e88a05c30153acd187483b9828308d4))
+* added inherit() CSS funtion to functions.json ([#1136](https://github.com/mdn/data/issues/1136)) ([753a0d3](https://github.com/mdn/data/commit/753a0d3349c4cfbb8148037ecc05bde8f199bd7a))
+* added random() & random-item() to types.json ([#1129](https://github.com/mdn/data/issues/1129)) ([07f7308](https://github.com/mdn/data/commit/07f73080eed4910ee4bf79490f1d40ad187e61c9))
+* added text-autospace-size property and specifiedValueNumber to schema ([#1125](https://github.com/mdn/data/issues/1125)) ([df384b2](https://github.com/mdn/data/commit/df384b28961c9dc5e022a2138073297bab52cce3))
+
+
+### Bug Fixes
+
+* **css:** allow image-set options without resolution or type ([#1134](https://github.com/mdn/data/issues/1134)) ([94b260f](https://github.com/mdn/data/commit/94b260f9bc8ac2d725813666476e1848691c5547))
+* **css:** correct the initial value of flood-opacity ([#1131](https://github.com/mdn/data/issues/1131)) ([98a639f](https://github.com/mdn/data/commit/98a639f3276b9f2c03c929cbbf6f5923202dda52))
+* **css:** text-box-edge is inherited ([#1132](https://github.com/mdn/data/issues/1132)) ([9ad64c2](https://github.com/mdn/data/commit/9ad64c28bf62a38dc7a6eb247a1f88accdb2b29d))
+
 ## [2.38.1](https://github.com/mdn/data/compare/v2.38.0...v2.38.1) (2026-11-18)
 
 
