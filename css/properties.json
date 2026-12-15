@@ -10596,7 +10596,7 @@
     "groups": [
       "Scalable Vector Graphics"
     ],
-    "initial": "black",
+    "initial": "1",
     "appliesto": "limitedSVGElementsStop",
     "computed": "asSpecified",
     "order": "perGrammar",
