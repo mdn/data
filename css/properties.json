@@ -10020,7 +10020,7 @@
     "mdn_url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-top"
   },
   "scroll-marker-group": {
-    "syntax": "none | before | after",
+    "syntax": "none | [ [ before | after ] || [ links | tabs ] ]",
     "media": "visual",
     "inherited": false,
     "animationType": "discrete",
