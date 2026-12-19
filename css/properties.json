@@ -6081,7 +6081,7 @@
     "groups": [
       "CSS Fonts"
     ],
-    "initial": "none",
+    "initial": "auto",
     "appliesto": "allElementsAndText",
     "computed": "asSpecified",
     "order": "orderOfAppearance",
@@ -8312,7 +8312,7 @@
     "groups": [
       "CSS Logical Properties and Values"
     ],
-    "initial": "0",
+    "initial": "auto",
     "appliesto": "sameAsWidthAndHeight",
     "computed": "sameAsMinWidthAndMinHeight",
     "order": "uniqueOrder",
@@ -8344,7 +8344,7 @@
     "groups": [
       "CSS Logical Properties and Values"
     ],
-    "initial": "0",
+    "initial": "auto",
     "appliesto": "sameAsWidthAndHeight",
     "computed": "sameAsMinWidthAndMinHeight",
     "order": "uniqueOrder",
@@ -8753,7 +8753,7 @@
     "groups": [
       "CSS Overflow"
     ],
-    "initial": "auto",
+    "initial": "visible",
     "appliesto": "blockContainersFlexContainersGridContainers",
     "computed": "asSpecifiedButVisibleOrClipReplacedToAutoOrHiddenIfOtherValueDifferent",
     "order": "perGrammar",
@@ -8800,7 +8800,7 @@
     "groups": [
       "CSS Overflow"
     ],
-    "initial": "auto",
+    "initial": "visible",
     "appliesto": "blockContainersFlexContainersGridContainers",
     "computed": "asSpecifiedButVisibleOrClipReplacedToAutoOrHiddenIfOtherValueDifferent",
     "order": "perGrammar",
@@ -9542,7 +9542,7 @@
     "groups": [
       "CSS Generated Content"
     ],
-    "initial": "dependsOnUserAgent",
+    "initial": "auto",
     "appliesto": "allElements",
     "computed": "asSpecified",
     "order": "uniqueOrder",
